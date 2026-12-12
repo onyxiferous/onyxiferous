@@ -8,7 +8,7 @@ const possibleAudios = ['Daniel Caverly - Awesome!',
                        'Moses Yoofee Trio - BOND',
                        'Knower - Window Shop',
                        'key vs. locket - safeword',
-                       'this thought - snuffles, Frizk']
+                       'snuffles, Frizk - this thought']
 
 /* fix */
 const songTitle = document.getElementById('song-title')
