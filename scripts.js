@@ -6,7 +6,7 @@ const possibleAudios = ['Daniel Caverly - Awesome!',
                        'Fall End Sea - snuffles',
                        'Himiko Kikuchi - Fluffy',
                        'Moses Yoofee Trio - BOND',
-                       'KNOWER - Window Shop',
+                       'Knower - Window Shop',
                        'key vs. locket - safeword',
                        'this thought - snuffles, Frizk']
 
