@@ -10,6 +10,7 @@ const possibleAudios = ['Awesome! - Daniel Caverly',
                        'key vs. locket - safeword',
                        'this thought - snuffles']
 
+/* fix */
 const songTitle = document.getElementById('song-title')
 
 document.addEventListener('visibilitychange', function () {
