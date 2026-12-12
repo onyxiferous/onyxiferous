@@ -1,4 +1,4 @@
-const possibleAudios = ['Awesome! - Daniel Caverly',
+const possibleAudios = ['Daniel Caverly - Awesome!',
                         'Beach for Tiger - Closing That Door',
                        'Beach for Tiger - Slip on By',
                        'Catpack - Midnight',
