@@ -30,7 +30,7 @@ targetDiv.addEventListener('click', function () {
 
   const selected_music = possibleAudios[Math.floor(Math.random() * possibleAudios.length)]
   const audio = document.getElementById("music");
-  audio.src = `./audio/${selected_music}.mp3`
+  audio.src = `./music/${selected_music}.mp3`
   audio.loop = true;
   audio.play();
 
