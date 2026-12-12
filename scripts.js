@@ -2,13 +2,13 @@ const possibleAudios = ['Awesome! - Daniel Caverly',
                         'Beach for Tiger - Closing That Door',
                        'Beach for Tiger - Slip on By',
                        'Catpack - Midnight',
-                       'Dirt - Mid Air Thief',
+                       'Mid Air Thief - Dirt',
                        'Fall End Sea - snuffles',
-                       'Fluffy - Himiko Kikuchi',
-                       'BOND - Moses Yoofee Trio, Moses Yoofee, Noah Fürbringer',
-                       'Window Shop - KNOWER',
+                       'Himiko Kikuchi - Fluffy',
+                       'Moses Yoofee Trio - BOND',
+                       'KNOWER - Window Shop',
                        'key vs. locket - safeword',
-                       'this thought - snuffles']
+                       'this thought - snuffles, Frizk']
 
 /* fix */
 const songTitle = document.getElementById('song-title')
