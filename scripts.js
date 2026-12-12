@@ -5,7 +5,7 @@ const possibleAudios = ['Awesome! - Daniel Caverly',
                        'Dirt - Mid Air Thief',
                        'Fall End Sea - snuffles',
                        'Fluffy - Himiko Kikuchi',
-                       'Moses Yoofee Trio, Moses Yoofee, Noah Fürbringer',
+                       'BOND - Moses Yoofee Trio, Moses Yoofee, Noah Fürbringer',
                        'Window Shop - KNOWER',
                        'key vs. locket - safeword',
                        'this thought - snuffles']
