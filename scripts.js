@@ -26,8 +26,6 @@ const targetDiv = document.getElementById('musicbound');
 
 targetDiv.addEventListener('click', function () {
   targetDiv.remove();
-  document.body.style.animationName = "pulse"
-
   const selected_music = possibleAudios[Math.floor(Math.random() * possibleAudios.length)]
   const audio = document.getElementById("music");
   audio.src = `./music/${selected_music}.mp3`
